@@ -1,0 +1,17 @@
+doc_id,policy_id,title,language,version,effective_date,expiry_date,status,supersedes,superseded_by,pair_doc_id,current_at_reference_date,word_count,path
+BILL-001-EN,BILL,Billing and Payments,en,1,2025-09-01,,current,,,BILL-001-FR,True,208,data/kb/BILL-001-EN.md
+BILL-001-FR,BILL,Facturation et paiements,fr,1,2025-09-01,,current,,,BILL-001-EN,True,251,data/kb/BILL-001-FR.md
+CANC-001-EN,CANC,Cancellation Policy,en,1,2023-01-01,2026-06-30,superseded,,CANC-002-EN,CANC-001-FR,False,117,data/kb/CANC-001-EN.md
+CANC-001-FR,CANC,Politique d'annulation,fr,1,2023-01-01,2026-06-30,superseded,,CANC-002-FR,CANC-001-EN,False,129,data/kb/CANC-001-FR.md
+CANC-002-EN,CANC,Cancellation Policy,en,2,2026-07-01,,current,CANC-001-EN,,CANC-002-FR,True,174,data/kb/CANC-002-EN.md
+CANC-002-FR,CANC,Politique d'annulation,fr,2,2026-07-01,,current,CANC-001-FR,,CANC-002-EN,True,181,data/kb/CANC-002-FR.md
+NET-001-EN,NET,Home Internet Plans,en,1,2026-02-01,,current,,,NET-001-FR,True,170,data/kb/NET-001-EN.md
+NET-001-FR,NET,Forfaits Internet résidentiel,fr,1,2026-02-01,,current,,,NET-001-EN,True,196,data/kb/NET-001-FR.md
+PLAN-001-EN,PLAN,Mobile Plans,en,1,2026-01-15,,current,,,PLAN-001-FR,True,221,data/kb/PLAN-001-EN.md
+PLAN-001-FR,PLAN,Forfaits mobiles,fr,1,2026-01-15,,current,,,PLAN-001-EN,True,256,data/kb/PLAN-001-FR.md
+ROAM-001-EN,ROAM,Roaming Policy,en,1,2024-06-01,2026-02-28,superseded,,ROAM-002-EN,ROAM-001-FR,False,209,data/kb/ROAM-001-EN.md
+ROAM-001-FR,ROAM,Politique d'itinérance,fr,1,2024-06-01,2026-02-28,superseded,,ROAM-002-FR,ROAM-001-EN,False,233,data/kb/ROAM-001-FR.md
+ROAM-002-EN,ROAM,Roaming Policy,en,2,2026-03-01,,current,ROAM-001-EN,,ROAM-002-FR,True,337,data/kb/ROAM-002-EN.md
+ROAM-002-FR,ROAM,Politique d'itinérance,fr,2,2026-03-01,,current,ROAM-001-FR,,ROAM-002-EN,True,373,data/kb/ROAM-002-FR.md
+SVC-001-EN,SVC,Service Information and Support,en,1,2026-01-01,,current,,,SVC-001-FR,True,207,data/kb/SVC-001-EN.md
+SVC-001-FR,SVC,Information sur le service et soutien,fr,1,2026-01-01,,current,,,SVC-001-EN,True,231,data/kb/SVC-001-FR.md

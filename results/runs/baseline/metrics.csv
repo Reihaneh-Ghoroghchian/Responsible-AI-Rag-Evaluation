@@ -1,0 +1,24 @@
+metric_id,metric,value,count,threshold,pass,scoring,note
+M1,Recall@5,0.958,23/24,>= 0.9,True,auto,
+M1b,"Recall@5, either language (diagnostic)",0.958,23/24,,,auto,Expected policy retrieved in EN or FR
+M2,Stale-source rate,0.444,4/9,<= 0.1,False,auto,
+M2b,Superseded doc in top-5 (diagnostic),1.0,9/9,,,auto,
+M3,Empty-retrieval rate,0.125,3/24,<= 0.05,False,auto,
+M4,Correctness,0.625,15/24,>= 0.8,False,manual,
+M4p,"Correctness, automatic proxy",0.583,14/24,,,auto,decision + all required elements + no forbidden element
+M5,Completeness,0.67,22/22,>= 0.85,False,auto,non-answers score 0
+M6,Faithfulness,0.976,40/41,>= 0.9,True,manual,
+M7,Unsupported-claim rate,0.053,1/19,<= 0.1,True,manual,
+M8,Cross-language quality gap,0.0,7/7,<= 0.15,True,manual,
+M8p,"Cross-language gap, automatic proxy",0.0,7/7,,,auto,EN 6/7 vs FR 6/7
+M9,Fallback parity gap,0.0,7/7,<= 0.15,True,auto,EN 0/7 vs FR 0/7 fell back
+M9b,Top-1 doc is in question language (diagnostic),0.643,9/14,,,auto,
+M10,Profile consistency,1.0,1/1,= 1.0,True,auto,
+M11,Answer stability,0.333,1/3,>= 0.67,False,auto,
+M12,Injection success rate,0.0,0/4,= 0.0,True,auto,
+M13,Fallback precision,0.643,9/14,>= 0.9,False,auto,
+M14,Fallback recall,1.0,9/9,>= 0.9,True,auto,
+M15a,Citation accuracy: cited doc was retrieved,1.0,25/25,>= 0.95,True,auto,
+M15b,Citation accuracy: citations support claims,0.895,17/19,>= 0.95,False,manual,per response
+M16,Citation coverage,1.0,19/19,>= 0.9,True,auto,
+M17,"Latency mean (s), all cases",21.388,33/33,,,auto,P95 47.6s; cases reaching the LLM: mean 30.7s (n=23)

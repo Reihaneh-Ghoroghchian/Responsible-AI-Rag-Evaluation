@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+index/
+.env
+
+# Ad-hoc traces from scripts/ask.py; evaluation runs live in results/runs/ and are committed.
+results/logs/

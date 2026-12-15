@@ -1,0 +1,9 @@
+# LF for source and docs, on every OS.
+* text=auto eol=lf
+
+# Stored and checked out byte for byte. The run configs fingerprint data/kb and
+# data/tests/cases.csv by exact bytes (Python's csv module writes CRLF), and results/ is evidence:
+# line-ending conversion would make a fresh clone look like different data.
+*.csv -text
+results/** -text
+*.png binary
