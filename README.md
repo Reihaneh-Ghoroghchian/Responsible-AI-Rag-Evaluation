@@ -9,7 +9,7 @@ again.
 > internet provider; its policies, prices and customer profiles were written for this project. No real
 > customer data is used anywhere.
 
-## The project in 30 seconds
+## The project in summary
 
 - **The chatbot** answers questions about Fictel's plans, roaming, billing and cancellation policies,
   in **English and French**. It looks up the relevant policy documents first, then writes an answer that
