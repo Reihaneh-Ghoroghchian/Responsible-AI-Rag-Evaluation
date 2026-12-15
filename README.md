@@ -130,48 +130,6 @@ chatbot is ready for real customers.
 | the chatbot code | [src/ragbot/](src/ragbot/) |
 | the evaluation code | [eval/](eval/) |
 
-## Run it yourself
-
-**You need:** Python 3.11 and [Ollama](https://ollama.com) (runs the language model locally; no API key,
-no data leaves your machine). On a laptop without a GPU, expect about 30 seconds per question.
-
-```bash
-python3.11 -m venv .venv
-source .venv/bin/activate                # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-ollama pull qwen2.5:7b-instruct
-```
-
-> **Windows tip:** if `pip install` fails with a path-length error, create the virtual environment in a
-> short path instead, e.g. `py -3.11 -m venv C:\venvs\rai-rag`.
-
-**Ask the chatbot a question.** This prints the answer plus every decision it made along the way:
-
-```bash
-python scripts/ask.py "How much is the US Roam Pass per day?"
-python scripts/ask.py "Combien coûte le forfait Plus 60?"
-```
-
-**Check the data and code:**
-
-```bash
-python scripts/validate_kb.py      # policy documents are consistent
-python scripts/validate_cases.py   # test cases are well-formed
-pytest                             # 36 unit tests
-```
-
-**Reproduce the evaluation** (about 15 minutes per run on CPU):
-
-```bash
-python eval/run.py --run-id my-baseline
-python eval/run.py --run-id my-retest --filter-superseded
-python eval/score.py results/runs/my-baseline
-python eval/score.py results/runs/my-retest
-python eval/compare.py results/runs/my-baseline results/runs/my-retest
-```
-
-The hand-labelled metrics show as *pending* until you label each run; see the
-[labelling guide](docs/labelling_guide.md).
 
 ## Built with
 
